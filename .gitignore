@@ -1,0 +1,41 @@
+# Configuração local e segredos — nunca versionar
+config.json
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dados reais / operacionais — nunca versionar
+dados/
+data/
+entrada/
+saida/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+!exemplos_saida/*.csv
+!exemplos_saida/*.xlsx
+!exemplos_saida/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Sistema/editor
+.DS_Store
+.vscode/
+.idea/
