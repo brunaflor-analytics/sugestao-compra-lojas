@@ -1,0 +1,4 @@
+origem_dados;loja;receita;ruptura_total;ruptura_interna;ruptura_externa;ruptura_pct_receita
+sintetico_ficticio;L01;16000.0;1000.0;800.0;200.0;6.25
+sintetico_ficticio;L02;9000.0;450.0;0.0;450.0;5.0
+sintetico_ficticio;L03;4000.0;100.0;100.0;0.0;2.5

@@ -1,0 +1,10 @@
+{
+  "aviso": "DADOS 100% SINTÉTICOS E FICTÍCIOS — demonstração, sem dado real",
+  "ruptura_total": 1550.0,
+  "ruptura_interna": 900.0,
+  "capital_estoque": 27100.0,
+  "linhas_posicao_antes": 4,
+  "linhas_posicao_consolidada": 3,
+  "estoque_consolidado": 145.0,
+  "regra_compra_e_saneamento": "fora da versão pública (interface apenas)"
+}

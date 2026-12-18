@@ -1,0 +1,4 @@
+origem_dados;classe;estoque_fisico;estoque_com_transito;capital_estoque;cobertura_dias_fisico;cobertura_dias_com_transito
+sintetico_ficticio;A;1050;1260;21000.0;55.3;66.3
+sintetico_ficticio;B;300;300;4500.0;60.0;60.0
+sintetico_ficticio;E;80;80;1600.0;0.0;0.0

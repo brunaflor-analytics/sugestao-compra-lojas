@@ -1,0 +1,4 @@
+origem_dados;loja;sku;estoque;transito;pendente;classe
+sintetico_ficticio;L01;900101;55;10;5;A
+sintetico_ficticio;L02;900102;90;20;0;B
+sintetico_ficticio;L03;900103;0;30;12;C
